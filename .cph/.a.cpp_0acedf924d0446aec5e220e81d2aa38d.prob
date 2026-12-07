@@ -1,0 +1,1 @@
+{"name":"Local: a","url":"/Users/yatinsharma/Documents/New project/ai/crwaler/a.cpp","tests":[{"id":1795773912248,"input":"7\n1 2 5 3 7 2 1","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/yatinsharma/Documents/New project/ai/crwaler/a.cpp","group":"local","local":true}
